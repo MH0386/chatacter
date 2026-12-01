@@ -278,7 +278,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "livekit-agents", extras = ["google", "mcp"], specifier = "~=1.8.13" },
+    { name = "livekit-agents", extras = ["google", "mcp"], specifier = "~=1.9.0" },
     { name = "pydantic-extra-types", specifier = ">=2.11.1" },
 ]
 
@@ -735,7 +735,7 @@ wheels = [
 
 [[package]]
 name = "livekit-agents"
-version = "1.8.13"
+version = "1.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiofiles" },
@@ -771,9 +771,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "watchfiles" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d9/24/02eec4182ffa5c8620ccc372dc87e1c353be389b71c6a202fbf9ff730bed/livekit_agents-1.8.13.tar.gz", hash = "sha256:92d626c4a56b88d3290f4fb23d69f7cece4e34410883ed1dbd1494997756883a", size = 2893732, upload-time = "2026-11-18T21:38:21.793Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a9/1a/7b6600ada047ad56a58ff45e5103550d718ba7ba5663f232301a71a7703f/livekit_agents-1.9.0.tar.gz", hash = "sha256:212d9e199525d4b8753cb93816b1fa1f67108a82927479d7ba0ef030d66f19c4", size = 2918288, upload-time = "2026-11-25T18:30:33.171Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fc/8c/1e513f8bf61afdd2b2e29230fa03ea1f373716b04280e21971fa022f5b0e/livekit_agents-1.8.13-py3-none-any.whl", hash = "sha256:787a3cc4eeefa6882679e8904d589317d6fa3318acd5ee3d5ba5b0935fd60f18", size = 3031922, upload-time = "2026-11-18T21:38:19.626Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/39/5e9edcf75a6447e9031ab425dea3760b5b7187ea4d7ce970c3c044ae227b/livekit_agents-1.9.0-py3-none-any.whl", hash = "sha256:eb5232188b14007c8e1e43f29dbf9b15159a2effcb58dec7152f8bf9c27923dd", size = 3061187, upload-time = "2026-11-25T18:30:30.631Z" },
 ]
 
 [package.optional-dependencies]
@@ -828,7 +828,7 @@ wheels = [
 
 [[package]]
 name = "livekit-plugins-google"
-version = "1.8.13"
+version = "1.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-auth" },
@@ -838,9 +838,9 @@ dependencies = [
     { name = "httpx2" },
     { name = "livekit-agents" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0d/ae/60cde3f68c9edf5815abab5c77b8c6e240c7fcb2c83f492eb74ed03a7e24/livekit_plugins_google-1.8.13.tar.gz", hash = "sha256:48473c8875fbd4ec29aa14a44d3a30b6bc948173cffe4f4608a579e46bd98965", size = 74865, upload-time = "2026-11-18T21:39:13.374Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0e/a5/2aea50ade4bd2addbf1d726919ee7c4ebfc356ef39327ef389acb0b35088/livekit_plugins_google-1.9.0.tar.gz", hash = "sha256:2de77eff18f084115bea44c6ee292665f38014db56a165f726bc84a5794eb76d", size = 75262, upload-time = "2026-11-25T18:31:21.914Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/11/00/43684c6f744597a66989bff4f09b4e8bb0ede8d10f2d5627e8ef2bee7fa2/livekit_plugins_google-1.8.13-py3-none-any.whl", hash = "sha256:abb7dadf007aa87127704de8125d43d2cbfbeaad36400ac0d708adf6a2365124", size = 85260, upload-time = "2026-11-18T21:39:12.12Z" },
+    { url = "https://files.pythonhosted.org/packages/84/93/56ee4133ba8e49ec6cae40235be626b3b1b887938e7b5229de0395cf0ad5/livekit_plugins_google-1.9.0-py3-none-any.whl", hash = "sha256:84a40f8c4678d413225f8b5313794ab8ccd5c9d413fb160f2980061f5bf166c5", size = 85679, upload-time = "2026-11-25T18:31:20.725Z" },
 ]
 
 [[package]]
