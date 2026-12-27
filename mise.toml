@@ -12,7 +12,7 @@ github-cli = "latest"
 uv = "latest"
 doppler = "latest"
 ffmpeg = "latest"
-jactionlint = "latest"
+arbitre = "latest"
 
 [settings]
 minimum_release_age = "0d"
