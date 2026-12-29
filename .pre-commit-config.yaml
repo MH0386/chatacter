@@ -94,8 +94,8 @@ repos:
     rev: v2.15.1
     hooks:
       - id: hadolint
-  - repo: https://github.com/jdx/jactionlint
-    rev: v2.7.2
+  - repo: https://github.com/jdx/arbitre
+    rev: v3.0.0
     hooks:
       - id: jactionlint
   - repo: https://github.com/astral-sh/ty-pre-commit
