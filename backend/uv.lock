@@ -288,7 +288,7 @@ dev = [
     { name = "pre-commit", specifier = ">=4.7.0" },
     { name = "pytest-emoji", specifier = ">=0.2.0" },
     { name = "pytest-md", specifier = ">=0.2.0" },
-    { name = "pytest-mergify", specifier = ">=2026.12.34" },
+    { name = "pytest-mergify", specifier = ">=2026.12.35" },
     { name = "uv-build", specifier = ">=0.13.10" },
 ]
 
@@ -1456,7 +1456,7 @@ wheels = [
 
 [[package]]
 name = "pytest-mergify"
-version = "2026.12.34"
+version = "2026.12.35"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pluggy" },
@@ -1464,13 +1464,13 @@ dependencies = [
     { name = "pytest-timeout" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/00/cb/9af04a9653e41081c38069d4b1f11daf2ffaf558bd37d86c12bcba85b020/pytest_mergify-2026.12.34-cp310-abi3-macosx_10_12_x86_64.whl", hash = "sha256:59cd7edb5df5ccdeef8c0260b39f096ab101d9820971cb50894bbb880f1243cd", size = 4470132, upload-time = "2026-12-28T15:59:30.474Z" },
-    { url = "https://files.pythonhosted.org/packages/aa/30/a89b6b9bfef33d5270897879874033d9dd8d153ce0e9b70b5ebea0f450e5/pytest_mergify-2026.12.34-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:75615c9645472bb5ed1ed27f4aa62b09bd9360a7a510d4a808229d6009c1ca1d", size = 4201870, upload-time = "2026-12-28T15:59:32.378Z" },
-    { url = "https://files.pythonhosted.org/packages/8c/7e/023db313f0f2506f18447ec08b805dfaea35d968d1eea7ad8de223bb58be/pytest_mergify-2026.12.34-cp310-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:e99b3f12fefd43b4152c52433c55a1bd4eb1d910563fc8dcecce3b7a84a65e55", size = 4413700, upload-time = "2026-12-28T15:59:34.534Z" },
-    { url = "https://files.pythonhosted.org/packages/fa/64/d6fb5ef531b2b0cf53990ac6776a86723dcca9a7a24e65c65129e35e7486/pytest_mergify-2026.12.34-cp310-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:275f4649c744804a9b338c842dc93a912ce735f064c32b348879e1aaa69626a9", size = 4655630, upload-time = "2026-12-28T15:59:36.622Z" },
-    { url = "https://files.pythonhosted.org/packages/fc/31/5687dc4e928e582d45c9b82454b123d39acad1f0540cf0d0006da85fbc21/pytest_mergify-2026.12.34-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:9226140ea511adc31ceaebe28e341cee829b4937190c09916193da5a4e84d5ac", size = 4424401, upload-time = "2026-12-28T15:59:38.368Z" },
-    { url = "https://files.pythonhosted.org/packages/7c/b1/59a1b832e9d1599ee2b08cfd7527bb01027b897198edb2d28ebc33507193/pytest_mergify-2026.12.34-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:bd928c9aaa76c5ba58a94b338ddfe4b967149ea6a86fac4ec61c9911ad0f2324", size = 4663901, upload-time = "2026-12-28T15:59:40.252Z" },
-    { url = "https://files.pythonhosted.org/packages/80/d5/7ad69b25be05a795e489e3a6d65d496addd4543f451a6cb3d505b0dab1a4/pytest_mergify-2026.12.34-cp310-abi3-win_amd64.whl", hash = "sha256:d8b0e8c3d900fee001439b081cab3b6c15d59536a00b200001204975d5b9aa57", size = 4256072, upload-time = "2026-12-28T15:59:41.99Z" },
+    { url = "https://files.pythonhosted.org/packages/65/53/ab872b292b574ac131bc9de237b6c06d9383d49a708de2cb05c7c1acb310/pytest_mergify-2026.12.35-cp310-abi3-macosx_10_12_x86_64.whl", hash = "sha256:69e65d2d90d355ab8f591b30e7b45fe94a34c7c30328a0a63d8e0940f97805f1", size = 4475168, upload-time = "2026-12-31T11:25:12.292Z" },
+    { url = "https://files.pythonhosted.org/packages/4c/1e/28b0362eb59d7887908a39bc915f6bb8aee8dfe4f6afc227b626e7ab487a/pytest_mergify-2026.12.35-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:360b0959f30c215785404a66dc5c529117f5228c92a717f8fd7088b309bf9290", size = 4204103, upload-time = "2026-12-31T11:25:14.313Z" },
+    { url = "https://files.pythonhosted.org/packages/f7/6c/fcc45a7b29ab06a1afdda71642b7f98296b36a411c2b63f79104335b83d4/pytest_mergify-2026.12.35-cp310-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:dd0b8fdf7d4639fe58fe6dd356007046bbe87f30d5142dd850f7dd6d06ed39f2", size = 4416581, upload-time = "2026-12-31T11:25:16.402Z" },
+    { url = "https://files.pythonhosted.org/packages/b7/8d/56292d8e41f50dcbdefe52d7b07481ac71a6710adaf7fbc2eb7969745342/pytest_mergify-2026.12.35-cp310-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:5eb72356207f31b6668052709563961d3c10b039ef382fde53ee6b480f5166fb", size = 4661363, upload-time = "2026-12-31T11:25:18.129Z" },
+    { url = "https://files.pythonhosted.org/packages/3a/55/28120340c6df063557fc57ed2ad22ee9d86f004e018e6a1c455a8c939424/pytest_mergify-2026.12.35-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:91c2e0fc43f3197a237e257e410c208e7cf1069fc78508c05a595305b09076cf", size = 4426951, upload-time = "2026-12-31T11:25:19.429Z" },
+    { url = "https://files.pythonhosted.org/packages/21/d3/69427f9753818e2f3979d2b0017900ca86159c4b5ac42882da3876504a4a/pytest_mergify-2026.12.35-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:9f3ad754d80e0e7f70eb12368cbb9b27526140cdc038cbe4dadc0285f9adcbec", size = 4669525, upload-time = "2026-12-31T11:25:20.818Z" },
+    { url = "https://files.pythonhosted.org/packages/ff/53/0c2b6943a670b1c5300cd2881bddea651cf5057802582ac61475e7025713/pytest_mergify-2026.12.35-cp310-abi3-win_amd64.whl", hash = "sha256:7da9faade29ef80dc96cb3996ad4b915d842d9d9bb1da62b13a8fb6fd16a801f", size = 4261534, upload-time = "2026-12-31T11:25:22.367Z" },
 ]
 
 [[package]]
