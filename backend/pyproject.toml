@@ -20,7 +20,7 @@ dev = [
   "pytest-emoji>=0.2.0",
   "pytest-md>=0.2.0",
   "pytest-mergify>=2026.12.35",
-  "uv-build>=0.13.10",
+  "uv-build>=0.14.0",
 ]
 
 [build-system]
