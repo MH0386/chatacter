@@ -7,7 +7,7 @@ repos:
         stages:
           - pre-push
   - repo: https://github.com/jendrikseipp/vulture
-    rev: v2.16
+    rev: v2.18
     hooks:
       - id: vulture
         args:
