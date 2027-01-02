@@ -1,7 +1,7 @@
 name: chatacter Dev
 services:
   livekit:
-    image: livekit/livekit-server:latest
+    image: livekit/livekit-server:latest@sha256:d5156d09b1053fd51a11d4cb568031185813044ea6a93a19363705fa270b1b3c
     command: --dev --bind 0.0.0.0 --node-ip 127.0.0.1
     ports:
       - 7880:7880
